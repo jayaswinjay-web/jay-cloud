@@ -1,19 +1,24 @@
 <div align="center">
-  <h1>☁️ JAY CLOUD</h1>
-  <p><em>Scalable cloud infrastructure platform for businesses</em></p>
-
-  <p>
-    <img src="https://img.shields.io/badge/language-JavaScript-F7DF1E?style=flat-square&logo=javascript" alt="JavaScript">
-    <img src="https://img.shields.io/badge/runtime-Node.js-339933?style=flat-square&logo=nodedotjs" alt="Node.js">
-    <img src="https://img.shields.io/badge/database-SQLite-003B57?style=flat-square&logo=sqlite" alt="SQLite">
-    <img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="License">
-  </p>
+  <img src="https://raw.githubusercontent.com/jayaswinjay-web/shared-assets/main/screenshots/jay-cloud-demo.svg" width="100%" alt="JAY CLOUD Screenshot">
 </div>
 
-![License](https://img.shields.io/github/license/jayaswinjay-web/jay-cloud?style=flat&color=1a8a7a)
-![Last Commit](https://img.shields.io/github/last-commit/jayaswinjay-web/jay-cloud?style=flat&color=1a8a7a)
-![CI](https://github.com/jayaswinjay-web/jay-cloud/actions/workflows/ci.yml/badge.svg)
-![GitHub Repo](https://img.shields.io/github/repo-size/jayaswinjay-web/jay-cloud?style=flat&color=1a8a7a)
+<br>
+
+<div align="center">
+
+[![License](https://img.shields.io/github/license/jayaswinjay-web/jay-cloud?style=flat&color=1a8a7a)](LICENSE)
+[![Last Commit](https://img.shields.io/github/last-commit/jayaswinjay-web/jay-cloud?style=flat&color=1a8a7a)](https://github.com/jayaswinjay-web/jay-cloud/commits)
+[![CI](https://github.com/jayaswinjay-web/jay-cloud/actions/workflows/ci.yml/badge.svg)](https://github.com/jayaswinjay-web/jay-cloud/actions)
+[![Repo Size](https://img.shields.io/github/repo-size/jayaswinjay-web/jay-cloud?style=flat&color=1a8a7a)](https://github.com/jayaswinjay-web/jay-cloud)
+[![Stars](https://img.shields.io/github/stars/jayaswinjay-web/jay-cloud?style=social)](https://github.com/jayaswinjay-web/jay-cloud)
+
+---
+
+### ⭐ Support This Project — [Star on GitHub](https://github.com/jayaswinjay-web/jay-cloud) ⭐
+
+---
+
+</div>
 
 ## Overview
 
@@ -82,6 +87,15 @@ See [DEPLOYMENT.md](DEPLOYMENT.md) for detailed deployment instructions, includi
 ## About JAY TECH SOLUTIONS
 
 JAY CLOUD is part of the [JAY TECH SOLUTIONS](https://jaytechsoln.in) product suite — a collection of business software products serving 50,000+ users across India.
+
+## Show Your Support
+
+- ⭐ **Star this repo** — helps others discover it
+- 🐛 **Report issues** — I respond within 24 hours
+- 📬 **Share feedback** — contact@jaytechsoln.in
+- ☕ **Buy me a coffee** — [Sponsor](https://github.com/sponsors/jayaswinjay-web)
+
+Made with ❤️ by [Aswin Jay](https://github.com/Aswinajay) — part of [JAY TECH SOLUTIONS](https://jaytechsoln.in)
 
 ## License
 
