@@ -1,0 +1,135 @@
+# JAY Cloud - Upload Instructions
+
+## Step 1: Upload These Files
+
+Upload the entire `php` folder contents to:
+`/home/ymjovhsr/jaycloud.jaytechsoln.in/`
+
+Files to upload:
+```
+php/
+├── api/
+│   ├── auth.php
+│   ├── files.php
+│   ├── folders.php
+│   ├── users.php
+│   ├── admin.php
+│   ├── share.php
+│   └── health.php
+├── includes/
+│   ├── config.php      ← EDIT THIS FIRST
+│   ├── database.php
+│   └── auth.php
+├── .htaccess
+├── setup-database.php
+└── root.htaccess
+```
+
+Also upload from `client/dist/`:
+```
+index.html
+assets/
+favicon.svg
+```
+
+---
+
+## Step 2: Rename root.htaccess
+
+After uploading, rename `root.htaccess` to `.htaccess` (remove "root")
+
+Or create a new `.htaccess` file with:
+```
+RewriteEngine On
+RewriteBase /
+
+RewriteRule ^api/(.*)$ php/api/$1 [L,QSA]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.html [L]
+```
+
+---
+
+## Step 3: Create uploads Folder
+
+Create folder: `/home/ymjovhsr/jaycloud.jaytechsoln.in/uploads/`
+
+---
+
+## Step 4: Set Permissions
+
+```bash
+chmod 777 /home/ymjovhsr/jaycloud.jaytechsoln.in/uploads
+chmod 755 /home/ymjovhsr/jaycloud.jaytechsoln.in/php
+```
+
+---
+
+## Step 5: Edit config.php
+
+Edit: `/home/ymjovhsr/jaycloud.jaytechsoln.in/php/includes/config.php`
+
+Change:
+```php
+define('DB_PASS', 'YOUR_PASSWORD_HERE');
+```
+
+To your MySQL password.
+
+---
+
+## Step 6: Create MySQL Database
+
+1. cPanel → MySQL Databases
+2. Create database: `ymjovhsr_jaycloud`
+3. Create user with password
+4. Add user to database (ALL PRIVILEGES)
+
+---
+
+## Step 7: Run Setup
+
+Visit: `http://jaycloud.jaytechsoln.in/php/setup-database.php`
+
+You should see "Database setup complete!"
+
+---
+
+## Step 8: Done!
+
+Visit: `http://jaycloud.jaytechsoln.in`
+
+Login: `admin@jaycloud.com` / `admin123`
+
+---
+
+## Final Structure
+
+```
+jaycloud.jaytechsoln.in/
+├── php/
+│   ├── api/
+│   ├── includes/
+│   └── .htaccess
+├── uploads/           ← Create this
+├── index.html
+├── assets/
+├── favicon.svg
+└── .htaccess
+```
+
+---
+
+## User Files Location
+
+Files are stored in:
+```
+uploads/
+├── [user-id-1]/
+│   ├── file1.pdf
+│   └── file2.jpg
+└── [user-id-2]/
+    └── doc.docx
+```

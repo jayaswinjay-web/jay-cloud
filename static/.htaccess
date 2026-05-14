@@ -1,0 +1,31 @@
+Options -MultiViews
+RewriteEngine On
+
+# Existing files
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+
+# Existing directories
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# API routes
+RewriteRule ^api/auth/register$ auth.php?action=register [L,QSA]
+RewriteRule ^api/auth/login$ auth.php?action=login [L,QSA]
+RewriteRule ^api/auth(/)?$ auth.php [L,QSA]
+
+RewriteRule ^api/files(/)?$ files.php [L,QSA]
+
+RewriteRule ^api/users/me(/)?$ user.php [L,QSA]
+
+RewriteRule ^api/health(/)?$ health.php [L,QSA]
+
+RewriteRule ^api/debug-files(/)?$ debug-files.php [L,QSA]
+
+RewriteRule ^check-users\.php$ check-users.php [L]
+
+# Root serve index.html
+RewriteRule ^$ index.html [L]
+
+# Everything else to index.html
+RewriteRule ^ index.html [L]

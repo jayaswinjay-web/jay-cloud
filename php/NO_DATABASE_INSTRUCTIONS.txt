@@ -1,0 +1,99 @@
+# JAY Cloud - NO DATABASE VERSION
+
+## No MySQL Required! Files stored directly.
+
+---
+
+## What to Upload
+
+### 1. Upload `php` folder contents to:
+`/home/ymjovhsr/jaycloud.jaytechsoln.in/`
+
+```
+php/
+├── api/
+│   ├── auth.php      # Login/Register
+│   ├── files.php     # File upload/download
+│   └── health.php    # Health check
+├── includes/
+│   ├── config.php    # Settings (no DB needed!)
+│   └── auth.php      # Auth functions
+├── .htaccess
+└── root.htaccess
+```
+
+### 2. Upload from `client/dist/`:
+- `index.html`
+- `assets/` folder
+- `favicon.svg`
+
+---
+
+## Create These Folders
+
+Create at: `/home/ymjovhsr/jaycloud.jaytechsoln.in/`
+
+1. `uploads/` - User files stored here
+2. `users/` - User data stored here (JSON files)
+
+---
+
+## Set Permissions
+
+```bash
+chmod 777 /home/ymjovhsr/jaycloud.jaytechsoln.in/uploads
+chmod 777 /home/ymjovhsr/jaycloud.jaytechsoln.in/users
+chmod 755 /home/ymjovhsr/jaycloud.jaytechsoln.in/php
+```
+
+---
+
+## Rename root.htaccess to .htaccess
+
+After uploading, rename `root.htaccess` to `.htaccess` in the root folder.
+
+Or create `.htaccess` with:
+```
+RewriteEngine On
+RewriteBase /
+RewriteRule ^api/(.*)$ php/api/$1 [L,QSA]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.html [L]
+```
+
+---
+
+## Done!
+
+Visit: `http://jaycloud.jaytechsoln.in`
+
+Users can register and their files go to:
+```
+uploads/
+├── [user-id-1]/
+│   ├── myfile.pdf
+│   └── photo.jpg
+└── [user-id-2]/
+    └── document.docx
+```
+
+---
+
+## Admin Login (First User)
+
+Register any account - it becomes admin!
+Or use the first registered account as admin.
+
+---
+
+## Features
+
+✅ No MySQL database needed
+✅ User registration/login
+✅ File upload (drag & drop)
+✅ File download
+✅ Folder creation
+✅ Each user has own folder
+✅ Storage limit tracking
+✅ Delete files
