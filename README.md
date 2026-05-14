@@ -10,6 +10,11 @@
   </p>
 </div>
 
+![License](https://img.shields.io/github/license/jayaswinjay-web/jay-cloud?style=flat&color=1a8a7a)
+![Last Commit](https://img.shields.io/github/last-commit/jayaswinjay-web/jay-cloud?style=flat&color=1a8a7a)
+![CI](https://github.com/jayaswinjay-web/jay-cloud/actions/workflows/ci.yml/badge.svg)
+![GitHub Repo](https://img.shields.io/github/repo-size/jayaswinjay-web/jay-cloud?style=flat&color=1a8a7a)
+
 ## Overview
 
 JAY CLOUD is a scalable cloud infrastructure platform offering storage, compute, and deployment solutions for businesses. Built with Node.js, it provides a full-stack architecture for managing cloud resources.
